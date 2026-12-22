@@ -1,4 +1,4 @@
-# Leonardo's Machines from Codex
+# Leonardo's Drawings from Codex Atlanticus
 
 https://yashaswyakella.github.io/CodexAtlanticus/
 
