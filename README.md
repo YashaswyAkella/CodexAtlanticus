@@ -1,4 +1,4 @@
-# Leonardo's Drawings from Codex Atlanticus
+# Leonardo da Vinci's works from Codex Atlanticus
 
 https://yashaswyakella.github.io/CodexAtlanticus/
 
