@@ -4,7 +4,7 @@ https://yashaswyakella.github.io/CodexAtlanticus/
 
 Leonardo da Vinci's machines from the Codex Atlanticus, rebuilt as interactive 3D models next to the original drawings, plus a browser for every page of the Codex. English and Italian.
 
-- **Organised in sections**, like a product site: Automata, Flight, War, Building, Water, Workshop, Music & Science, Architecture & Nature, Notes, and All pages. Each section has its own landing page with its machines and its pages of the Codex, and the larger sections are split into groups (guns, catapults, cranes, pumps, gears, clocks and so on).
+- **Organised in sections**: Automata, Flight, War, Building, Water, Workshop, Music & Science, Architecture & Nature, Notes, and All pages. Each section has its own landing page with its machines and its pages of the Codex, and the larger sections are split into groups (guns, catapults, cranes, pumps, gears, clocks and so on).
 - **386 machines** in 3D. Each one can be orbited, played, taken apart and rebuilt, shown in X-ray or wireframe, and has its parts labelled.
 - **The Codex, page by page**: all 1,119 sheets, front and back (2,243 scans), searchable by folio number, filterable by topic, with the famous pages titled and linked to their 3D model.
 - **Ask Leonardo**: a click-only chat with fixed answers about each machine and about the notebooks.
