@@ -40,6 +40,6 @@ Each model is traced from the sheet named under its title, and every machine pag
 - **Drawings**: Leonardo da Vinci, Codex Atlanticus, Veneranda Biblioteca Ambrosiana, Milan. Scans from Wikimedia Commons, category "Codex Atlanticus (codex-atlanticus.it)", marked there as public domain (faithful reproductions of two-dimensional public-domain works). Chat portrait: the Turin self-portrait, also from Wikimedia Commons.
 - **Reference list of machines and readings of the sheets**: [Leonardo3 Research Center](https://www.leonardo3.net/en/l3-research-center/l3-collection/); Mark Rosheim's reconstruction of the robot knight; Wikipedia; Museo Leonardiano, Vinci. Each machine page lists its own sources.
 - **3D**: [Three.js](https://threejs.org/) r128 (MIT licence).
-- Models, texts and site built with Claude (Anthropic).
+- Models, texts and site built with Claude.
 
 Whether a faithful photograph of an old drawing is itself protected differs from country to country. If you reuse the scans, check the rules that apply where you are.
